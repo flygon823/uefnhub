@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UEFN Creative Hub | Next Gen Community</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Outfit:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <!-- FontAwesome placeholder, assuming user might have kit or use SVGs. Using placeholder link for now, will fallback to text icons if needed or user can replace -->
+    <!-- Using inline SVGs for icons in actual implementation to be safe -->
+</head>
+
+<body>
+    <div class="cursor-glow"></div>
+
+    <header class="header">
+        <div class="logo">
+            <span class="logo-text">UEFN <span class="highlight">HUB</span></span>
+        </div>
+        <nav class="nav">
+            <a href="#hero" class="nav-link active">HOME</a>
+            <a href="#about" class="nav-link">ABOUT</a>
+            <a href="#showcase" class="nav-link">SHOWCASE</a>
+            <a href="#join" class="nav-link join-btn">JOIN COMMUNITY</a>
+        </nav>
+        <button class="mobile-menu-btn" aria-label="Menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <div class="hero-bg">
+                <div class="grid-overlay"></div>
+                <div class="glow-sphere"></div>
+            </div>
+            <div class="hero-content">
+                <h1 class="glitch-text" data-text="BUILD THE FUTURE">BUILD THE FUTURE</h1>
+                <p class="hero-subtitle">UEFNクリエイターのための、次世代コミュニティ。</p>
+                <div class="cta-group">
+                    <a href="#join" class="btn primary-btn">
+                        <span class="btn-text">コミュニティに参加する</span>
+                        <div class="btn-glitch"></div>
+                    </a>
+                    <a href="#about" class="btn secondary-btn">もっと詳しく</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section">
+            <div class="container">
+                <h2 class="section-title">WHY JOIN US?</h2>
+                <div class="features-grid">
+                    <div class="feature-card glass-panel">
+                        <div class="icon-box">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                                <polyline points="2 17 12 22 22 17"></polyline>
+                                <polyline points="2 12 12 17 22 12"></polyline>
+                            </svg>
+                        </div>
+                        <h3>Collaborate</h3>
+                        <p>トップクリエイター同士でノウハウを共有し、協力して最高傑作を生み出そう。</p>
+                    </div>
+                    <div class="feature-card glass-panel">
+                        <div class="icon-box">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M12 20h9"></path>
+                                <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path>
+                            </svg>
+                        </div>
+                        <h3>Learn</h3>
+                        <p>Verseスクリプトからレベルデザインまで、最新のUEFN技術を深く学べる。</p>
+                    </div>
+                    <div class="feature-card glass-panel">
+                        <div class="icon-box">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="9" cy="7" r="4"></circle>
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                            </svg>
+                        </div>
+                        <h3>Connect</h3>
+                        <p>情熱を持った仲間と繋がり、新しいプロジェクトやチームを見つけよう。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="showcase" class="showcase-section">
+            <div class="container">
+                <h2 class="section-title">CREATOR SHOWCASE</h2>
+                <div class="showcase-grid">
+                    <!-- Placeholders for showcase items -->
+                    <div class="showcase-item">
+                        <div class="showcase-img placeholder-gradient-1"></div>
+                        <div class="showcase-info">
+                            <h4>Neon City Run</h4>
+                            <p>by CreatorX</p>
+                        </div>
+                    </div>
+                    <div class="showcase-item">
+                        <div class="showcase-img placeholder-gradient-2"></div>
+                        <div class="showcase-info">
+                            <h4>Zero Build Arena</h4>
+                            <p>by ProBuilder</p>
+                        </div>
+                    </div>
+                    <div class="showcase-item">
+                        <div class="showcase-img placeholder-gradient-3"></div>
+                        <div class="showcase-info">
+                            <h4>Mystery Manor</h4>
+                            <p>by MysteryDev</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="join" class="join-section">
+            <div class="join-bg-glow"></div>
+            <div class="container">
+                <div class="join-content glass-panel">
+                    <h2>READY TO CREATE?</h2>
+                    <p>今すぐコミュニティに参加して、あなたのクリエイティビティを解放しよう。</p>
+                    <a href="#" class="btn primary-btn large-btn">
+                        DISCORDに参加する
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <h2 class="section-title">CONTACT US</h2>
+                <div class="contact-container glass-panel">
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required placeholder="Your Name">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required placeholder="your@email.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" required placeholder="Your message here..."
+                                rows="5"></textarea>
+                        </div>
+                        <button type="submit" class="btn primary-btn submit-btn">
+                            <span class="btn-text">SEND MESSAGE</span>
+                            <div class="btn-glitch"></div>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">UEFN <span class="highlight">HUB</span></div>
+                <div class="footer-links">
+                    <a href="#">Twitter</a>
+                    <a href="#">Discord</a>
+                    <a href="#">YouTube</a>
+                </div>
+                <p class="copyright">&copy; 2024 UEFN Creative Hub. Not affiliated with Epic Games.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
